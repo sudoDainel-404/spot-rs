@@ -1,6 +1,6 @@
 # spot-rs
 
-Published at [github.com/sudoDainel-404/spot-rs](https://github.com/sudoDainel-404/spot-rs).
+Published at [github.com/sudoDaniel-404/spot-rs](https://github.com/sudoDaniel-404/spot-rs).
 
 A from-scratch **Rust** rewrite of [rauchg/spot](https://github.com/rauchg/spot),
 a tiny ack-style file search utility. The original is a ~200-line Bash
