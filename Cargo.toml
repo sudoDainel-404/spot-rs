@@ -1,0 +1,20 @@
+[package]
+name = "spot"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Tiny ack-style file search utility - Rust rewrite of rauchg/spot"
+license = "BSD-3-Clause"
+repository = "https://github.com/sudoDainel-404/spot-rs"
+readme = "README.md"
+
+[[bin]]
+name = "spot"
+path = "src/main.rs"
+
+[dependencies]
+regex = "1"
+
+[profile.release]
+lto = true
+strip = true
