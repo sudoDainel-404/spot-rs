@@ -5,7 +5,7 @@ edition = "2021"
 rust-version = "1.70"
 description = "Tiny ack-style file search utility - Rust rewrite of rauchg/spot"
 license = "BSD-3-Clause"
-repository = "https://github.com/sudoDainel-404/spot-rs"
+repository = "https://github.com/sudoDaniel-404/spot-rs"
 readme = "README.md"
 
 [[bin]]
